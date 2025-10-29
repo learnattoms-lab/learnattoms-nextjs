@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TOMS Next.js Frontend
 
-## Getting Started
+> Modern, performant, accessible frontend for The Online Music School (TOMS)
 
-First, run the development server:
+## 📚 Documentation
+
+- **[Implementation Plan](./IMPLEMENTATION_PLAN.md)** - Complete architecture and strategy
+- **[Implementation Guide](./IMPLEMENTATION_GUIDE.md)** - Step-by-step code examples and instructions
+
+## 🚀 Quick Start
 
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build for production
+npm run build
+
+# Start production server
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🎨 Design System
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Brand Color**: Orange (#f97316)
+- **Typography**: Inter (body), Poppins (headings)
+- **Framework**: Next.js 16 (App Router)
+- **Styling**: Tailwind CSS v4
+- **Components**: Custom built with Radix UI primitives
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📁 Project Structure
 
-## Learn More
+```
+src/
+├── app/              # Next.js App Router pages
+├── components/        # Reusable UI components
+├── lib/              # Utilities and helpers
+├── store/            # Zustand state management
+└── types/            # TypeScript type definitions
+```
 
-To learn more about Next.js, take a look at the following resources:
+## 🛠️ Tech Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Framework**: Next.js 16 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS v4
+- **State**: Zustand + TanStack Query
+- **Forms**: React Hook Form + Zod
+- **UI**: Radix UI primitives
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📋 Implementation Phases
 
-## Deploy on Vercel
+1. **Foundation** - Setup, design tokens, base components
+2. **Public Pages** - Homepage, category pages, static pages
+3. **Authentication** - Login, register, auth middleware
+4. **Dashboard** - Protected routes, user dashboard
+5. **Advanced Features** - Sessions, payments, real-time
+6. **Polish** - Performance, accessibility, testing
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🎯 Goals
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- ✅ **Performance**: Lighthouse 90+ (all categories)
+- ✅ **Accessibility**: WCAG 2.1 AA compliant
+- ✅ **Type Safety**: 100% TypeScript coverage
+- ✅ **Bundle Size**: < 200KB initial JS
+- ✅ **Core Web Vitals**: All green
+
+## 📝 Current Status
+
+**Phase 1: Foundation** - In Progress
+
+Next steps:
+1. Complete dependency installation
+2. Setup Tailwind configuration with design tokens
+3. Build base UI components (Button, Input, Card)
+4. Implement Navbar and Footer
+
+## 🤝 Contributing
+
+Follow the implementation guide step-by-step. Each phase builds on the previous one.
+
+---
+
+**Last Updated**: 2025-01-XX
